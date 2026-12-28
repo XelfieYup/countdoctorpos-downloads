@@ -1,2 +1,2 @@
-# tori-downloads
-Tori's download repository for Windows and Android.
+# CountDoctor POS
+CountDoctor's download repository for Windows and Android.
